@@ -27,12 +27,12 @@ public class Main {
         entrada = factory.generarEntrada();
         salida = factory.generarSalida();
 
-        // Inicializar flota principal (puedes agregar transportes iniciales si quieres)
+        // Inicializar flota principal 
         flotaPrincipal = new Flota.Builder()
                 .modelo("Flota Principal")
                 .fabricante("OperatorInc")
-                .capacidadPasajeros(0)
-                .autonomia(0.0)
+                .capacidadPasajeros(234)
+                .autonomia(11000.0)
                 .display(new ConsoleDisplay()) // Display por defecto, se cambia al mostrar
                 .build();
 
